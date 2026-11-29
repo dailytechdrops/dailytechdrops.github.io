@@ -132,5 +132,40 @@
         "watch_s": 2.5
       }
     }
+  },
+  {
+    "date": "2026-11-29",
+    "styles": {
+      "callout": {
+        "reach": 26,
+        "reels": 4,
+        "saves_shares": 0,
+        "watch_s": 2.0
+      },
+      "curiosity": {
+        "reach": 25,
+        "reels": 4,
+        "saves_shares": 0,
+        "watch_s": 2.3
+      },
+      "demo": {
+        "reach": 6,
+        "reels": 3,
+        "saves_shares": 0,
+        "watch_s": 2.4
+      },
+      "number": {
+        "reach": 19,
+        "reels": 4,
+        "saves_shares": 0,
+        "watch_s": 2.1
+      },
+      "question": {
+        "reach": 31,
+        "reels": 7,
+        "saves_shares": 0,
+        "watch_s": 2.8
+      }
+    }
   }
 ]
