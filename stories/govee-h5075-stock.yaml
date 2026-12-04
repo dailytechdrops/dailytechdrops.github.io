@@ -1,0 +1,11 @@
+name: govee-h5075-stock
+reel:
+  name: Govee Bluetooth Thermometer Hygrometer H5075
+  product_photo: assets/products/govee-h5075.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: cozy living room winter
+    caption: Is your room too dry?
+    voiceover: Dry winter air was wrecking my sleep.
+  - query: bedroom window morning light
+    voiceover: This little Govee sensor tracks humidity and sends alerts to my phone.

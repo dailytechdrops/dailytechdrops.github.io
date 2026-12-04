@@ -1,0 +1,11 @@
+name: ubeesize-tripod-stock
+reel:
+  name: UBeesize Flexible Phone Tripod with Wireless Remote
+  product_photo: assets/products/ubeesize-tripod.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: beach sunset travel
+    caption: Steady phone video anywhere
+    voiceover: My videos were always shaky.
+  - query: family picnic park
+    voiceover: This flexible tripod wraps around anything and has a wireless remote.

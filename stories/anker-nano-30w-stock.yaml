@@ -1,0 +1,11 @@
+name: anker-nano-30w-stock
+reel:
+  name: Anker Nano Charger (30W)
+  product_photo: assets/products/anker-nano-30w.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: airport terminal travelers
+    caption: Charger too bulky for travel?
+    voiceover: My old charger took up half my bag.
+  - query: airplane window clouds
+    voiceover: This Anker Nano charger folds flat and delivers thirty watts.

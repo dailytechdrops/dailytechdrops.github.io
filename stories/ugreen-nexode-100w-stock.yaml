@@ -1,0 +1,11 @@
+name: ugreen-nexode-100w-stock
+reel:
+  name: UGREEN Nexode Pro 100W 4-Port GaN Charger
+  product_photo: assets/products/ugreen-nexode-100w.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: messy desk cables office
+    caption: Outlet full of chargers?
+    voiceover: My desk outlet was a mess of chargers.
+  - query: modern minimal home office
+    voiceover: This UGREEN charger runs four devices at once, up to a hundred watts.
