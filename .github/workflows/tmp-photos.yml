@@ -15,7 +15,7 @@ jobs:
       - run: |
           git config user.name "daily-tech-drops-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add assets/products
+          git add assets/products tmp_photos/preview
           git commit -m "Brand-site product photos (temp)" || echo none
           git pull --rebase -q origin claude/project-thread-9co8xb || true
           git push origin HEAD:claude/project-thread-9co8xb

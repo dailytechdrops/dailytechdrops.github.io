@@ -29,11 +29,19 @@ def cands(url):
     return [urljoin(url,c.replace('&amp;','&')) for c in out]
 for l in open('tmp_photos/list.txt'):
     if not l.strip(): continue
-    slug,url=l.split()
+    parts=l.split(); slug,url=parts[0],parts[1]; mode=parts[2] if len(parts)>2 else '0'
     try:
         cs=cands(url); print(slug,len(cs),cs[:3])
         best=None
-        for c in cs[:5]:
+        if mode=='P':
+            os.makedirs('tmp_photos/preview',exist_ok=True)
+            for k,c in enumerate(cs[:6]):
+                try:
+                    im=Image.open(io.BytesIO(requests.get(c,headers=H,timeout=40).content)).convert('RGB'); im.thumbnail((700,700)); im.save(f'tmp_photos/preview/{slug}-{k}.jpg',quality=80)
+                except Exception as e: print('skip',k,e)
+            continue
+        cs=cs[int(mode):]
+        for c in cs[:1]:
             try:
                 im=Image.open(io.BytesIO(requests.get(c,headers=H,timeout=40).content))
             except Exception: continue
