@@ -1,5 +1,0 @@
-logitech-k380 https://www.logitech.com/en-us/shop/p/k380-multi-device P
-soundcore-motion-300 https://www.soundcore.com/products/soundcore-motion-300-portable-bluetooth-speaker P
-govee-water-sensor https://us.govee.com/products/govee-wi-fi-water-sensors-alarm P
-govee-h5075 https://us.govee.com/products/govee-bluetooth-hygrometer-thermometer-h5075 1
-yubikey-c-nfc https://www.yubico.com/product/security-key-c-nfc-by-yubico-black/ 0

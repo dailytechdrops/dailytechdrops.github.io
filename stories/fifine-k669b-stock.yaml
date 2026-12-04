@@ -1,0 +1,11 @@
+name: fifine-k669b-stock
+reel:
+  name: FIFINE K669B USB Microphone
+  product_photo: assets/products/fifine-k669b.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: home office video call
+    caption: Sound clearer on every call
+    voiceover: My laptop mic made me sound like I was in a tunnel.
+  - query: podcast recording studio
+    voiceover: This Fifine USB mic plugs in and works right away.

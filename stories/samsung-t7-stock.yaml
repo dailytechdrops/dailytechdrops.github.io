@@ -1,0 +1,11 @@
+name: samsung-t7-stock
+reel:
+  name: Samsung T7 Portable SSD 1TB
+  product_photo: assets/products/samsung-t7.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: video editing desk studio
+    caption: Laptop storage always full?
+    voiceover: My laptop storage was always full.
+  - query: hiking mountain landscape
+    voiceover: This Samsung T7 SSD fits in a pocket and moves files fast.

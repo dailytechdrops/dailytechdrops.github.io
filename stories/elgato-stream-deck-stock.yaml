@@ -1,0 +1,11 @@
+name: elgato-stream-deck-stock
+reel:
+  name: Elgato Stream Deck MK.2
+  product_photo: assets/products/elgato-stream-deck.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: streamer desk setup monitors
+    caption: One tap runs everything
+    voiceover: I click through the same menus all day.
+  - query: podcast studio microphone
+    voiceover: This Stream Deck turns fifteen keys into one tap shortcuts.

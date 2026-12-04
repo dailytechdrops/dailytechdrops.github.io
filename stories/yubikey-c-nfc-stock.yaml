@@ -1,0 +1,11 @@
+name: yubikey-c-nfc-stock
+reel:
+  name: Yubico Security Key C NFC
+  product_photo: assets/products/yubikey-c-nfc.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: padlock security metal door
+    caption: Is a password enough?
+    voiceover: Passwords alone are not enough anymore.
+  - query: laptop typing keyboard desk
+    voiceover: This Yubico key connects by USB-C or tap, and it is FIDO certified.

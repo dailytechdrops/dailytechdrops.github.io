@@ -1,0 +1,11 @@
+name: eufy-c30-stock
+reel:
+  name: eufy Security Video Doorbell C30
+  product_photo: assets/products/eufy-c30.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: front door house exterior
+    caption: Missed a package again?
+    voiceover: I never hear when packages arrive.
+  - query: porch suburban neighborhood
+    voiceover: This eufy doorbell has two K video, a battery, and no monthly fee.

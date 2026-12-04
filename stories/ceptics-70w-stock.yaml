@@ -1,0 +1,11 @@
+name: ceptics-70w-stock
+reel:
+  name: Ceptics 70W Universal Travel Adapter
+  product_photo: assets/products/ceptics-70w.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: european city street travel
+    caption: Wrong plug on vacation?
+    voiceover: I packed the wrong plug again.
+  - query: airport departures board
+    voiceover: This Ceptics adapter works in most countries and charges five devices.

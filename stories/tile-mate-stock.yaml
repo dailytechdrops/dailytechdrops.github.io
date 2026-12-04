@@ -1,0 +1,11 @@
+name: tile-mate-stock
+reel:
+  name: Tile Mate Bluetooth Tracker
+  product_photo: assets/products/tile-mate.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: house keys on wooden table
+    caption: Keys missing again?
+    voiceover: I lose my keys every single week.
+  - query: city street morning commute
+    voiceover: This Tile tracker rings my keys right from my phone.

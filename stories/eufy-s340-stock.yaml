@@ -1,0 +1,11 @@
+name: eufy-s340-stock
+reel:
+  name: eufy SoloCam S340
+  product_photo: assets/products/eufy-s340.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: backyard house exterior garden
+    caption: Blind spots around your house?
+    voiceover: My backyard camera missed everything.
+  - query: driveway suburban house evening
+    voiceover: This eufy camera has two lenses, a solar panel and a pan and tilt view.

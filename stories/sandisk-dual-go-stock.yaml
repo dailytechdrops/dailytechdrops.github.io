@@ -1,0 +1,11 @@
+name: sandisk-dual-go-stock
+reel:
+  name: SanDisk Ultra Dual Drive Go USB Type-C 128GB
+  product_photo: assets/products/sandisk-dual-go.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: laptop desk office work
+    caption: Free up 128 gigabytes fast
+    voiceover: My phone storage was always full.
+  - query: mountain landscape photographer
+    voiceover: This SanDisk drive plugs into USB-C and USB-A.

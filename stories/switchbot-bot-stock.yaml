@@ -1,0 +1,11 @@
+name: switchbot-bot-stock
+reel:
+  name: SwitchBot Bot Smart Button Pusher
+  product_photo: assets/products/switchbot-bot.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: cozy living room evening
+    caption: Make any switch smart
+    voiceover: I wanted smart lights without rewiring.
+  - query: apartment bedroom lamp
+    voiceover: This SwitchBot presses any switch for me, on a timer or from the app.

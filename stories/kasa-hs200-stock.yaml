@@ -1,0 +1,12 @@
+name: kasa-hs200-stock
+reel:
+  name: Kasa Smart Wi-Fi Light Switch HS200
+  product_photo: assets/products/kasa-hs200.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: home hallway evening light
+    caption: Forgot the lights again?
+    voiceover: I always forgot to turn the lights off.
+  - query: living room lamp night
+    voiceover: This Kasa switch replaces my wall switch and works with Alexa and Google
+      Home.

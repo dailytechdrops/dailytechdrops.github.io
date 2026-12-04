@@ -1,0 +1,12 @@
+name: redtiger-f7n-stock
+reel:
+  name: REDTIGER F7N 4K Dash Cam
+  product_photo: assets/products/redtiger-f7n.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: city traffic road driving
+    caption: Need proof on the road?
+    voiceover: One bad driver can ruin your week.
+  - query: highway night traffic
+    voiceover: This Redtiger dash cam records four K in front and one oh eight zero
+      p in back.
