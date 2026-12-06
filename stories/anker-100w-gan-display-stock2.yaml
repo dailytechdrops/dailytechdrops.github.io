@@ -1,0 +1,11 @@
+name: anker-100w-gan-display-stock2
+reel:
+  name: Anker 100W 3-Port GaN Charger with Smart Display
+  product_photo: assets/products/anker-100w-gan-display.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: tangled charger cables
+    caption: Still carrying three chargers?
+    voiceover: I carried three chargers everywhere.
+  - query: airport lounge travel
+    voiceover: This Anker charger has three USB-C ports and a smart display.

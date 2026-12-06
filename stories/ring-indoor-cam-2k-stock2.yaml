@@ -1,0 +1,11 @@
+name: ring-indoor-cam-2k-stock2
+reel:
+  name: Ring Indoor Cam 2K
+  product_photo: assets/products/ring-indoor-cam-2k.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: empty living room
+    caption: Who is home right now?
+    voiceover: I wanted to check on my house from anywhere.
+  - query: cozy living room shelf
+    voiceover: This Ring camera is small and records in 2K.

@@ -1,0 +1,11 @@
+name: kootek-cooling-pad-stock2
+reel:
+  name: KOOTEK Laptop Cooling Pad
+  product_photo: assets/products/kootek-cooling-pad.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: hot laptop on desk
+    caption: The reason laptops get loud
+    voiceover: My laptop sounded like a jet every night.
+  - query: modern home office desk
+    voiceover: This KOOTEK pad adds fans under it to help it run cooler.

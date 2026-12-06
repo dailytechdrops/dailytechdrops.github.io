@@ -1,0 +1,11 @@
+name: fospower-crank-radio-stock2
+reel:
+  name: FosPower NOAA Weather Radio with Hand Crank
+  product_photo: assets/products/fospower-crank-radio.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: storm clouds lightning
+    caption: What if the power goes out?
+    voiceover: I was not ready the last time the power went out.
+  - query: dark living room candle
+    voiceover: This radio has NOAA alerts, solar and a hand crank.

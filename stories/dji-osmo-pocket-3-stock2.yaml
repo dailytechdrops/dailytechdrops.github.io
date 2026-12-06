@@ -1,0 +1,11 @@
+name: dji-osmo-pocket-3-stock2
+reel:
+  name: DJI Osmo Pocket 3
+  product_photo: assets/products/dji-osmo-pocket-3.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: mountain hiking trail
+    caption: Smooth video from your pocket
+    voiceover: My trip videos always looked shaky.
+  - query: scenic travel coast
+    voiceover: The Osmo Pocket 3 has 3-axis stabilization and 4K.

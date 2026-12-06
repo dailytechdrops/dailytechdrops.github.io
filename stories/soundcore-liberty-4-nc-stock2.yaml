@@ -1,0 +1,11 @@
+name: soundcore-liberty-4-nc-stock2
+reel:
+  name: Anker Soundcore Liberty 4 NC Earbuds
+  product_photo: assets/products/soundcore-liberty-4-nc.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: crowded subway train
+    caption: Three minutes of quiet on the train
+    voiceover: I needed some quiet on my commute.
+  - query: city street evening
+    voiceover: These Soundcore earbuds have noise cancelling.

@@ -1,0 +1,11 @@
+name: gopro-hero13-stock2
+reel:
+  name: GoPro HERO13 Black
+  product_photo: assets/products/gopro-hero13.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: mountain biking trail
+    caption: Capture the whole trip
+    voiceover: I wanted to film the whole trip.
+  - query: ocean waves beach
+    voiceover: The HERO13 shoots 5.3K video.

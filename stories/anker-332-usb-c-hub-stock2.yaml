@@ -1,0 +1,11 @@
+name: anker-332-usb-c-hub-stock2
+reel:
+  name: Anker 332 USB-C Hub
+  product_photo: assets/products/anker-332-usb-c-hub.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - query: laptop on minimalist desk
+    caption: Remote worker with one port?
+    voiceover: My laptop never had enough ports.
+  - query: clean desk workspace
+    voiceover: This Anker hub adds HDMI and extra USB ports.
