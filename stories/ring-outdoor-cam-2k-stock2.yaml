@@ -4,8 +4,8 @@ reel:
   product_photo: assets/products/ring-outdoor-cam-2k.jpg
   end_voiceover: Comment SHOP and I will send you the link.
   beats:
-  - query: front porch house door
-    caption: Who is at your door right now?
+  - caption: Who is at your door right now?
     voiceover: I never knew who was at my door.
-  - query: suburban house exterior
-    voiceover: This Ring camera records outside in 2K.
+    pixabay: 156373
+  - voiceover: This Ring camera records outside in 2K.
+    pixabay: 84878

@@ -4,8 +4,8 @@ reel:
   product_photo: assets/products/macbook-air-13-m5.jpg
   end_voiceover: Comment SHOP and I will send you the link.
   beats:
-  - query: modern desk workspace morning
-    caption: Watch this laptop fit anywhere
+  - caption: Watch this laptop fit anywhere
     voiceover: I wanted a laptop that was thin and fast.
-  - query: cafe table window light
-    voiceover: The MacBook Air has the M5 chip and a thin design.
+    pixabay: 22355
+  - voiceover: The MacBook Air has the M5 chip and a thin design.
+    pixabay: 133319

@@ -4,8 +4,8 @@ reel:
   product_photo: assets/products/garmin-forerunner-165.jpg
   end_voiceover: Comment SHOP and I will send you the link.
   beats:
-  - query: runner sunrise road
-    caption: A running gift idea
+  - caption: A running gift idea
     voiceover: I wanted to track every run properly.
-  - query: forest trail morning
-    voiceover: The Forerunner 165 has GPS and an AMOLED screen.
+    pixabay: 10809
+  - voiceover: The Forerunner 165 has GPS and an AMOLED screen.
+    pixabay: 15748

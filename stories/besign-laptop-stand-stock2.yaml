@@ -4,8 +4,8 @@ reel:
   product_photo: assets/products/besign-laptop-stand.jpg
   end_voiceover: Comment SHOP and I will send you the link.
   beats:
-  - query: neck pain office
-    caption: Neck hurting from your laptop?
+  - caption: Neck hurting from your laptop?
     voiceover: My neck hurt from looking down all day.
-  - query: home office desk setup
-    voiceover: This aluminum stand lifts the laptop up to 6 inches.
+    pixabay: 96
+  - voiceover: This aluminum stand lifts the laptop up to 6 inches.
+    pixabay: 31392

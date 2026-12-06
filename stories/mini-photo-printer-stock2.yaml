@@ -4,8 +4,8 @@ reel:
   product_photo: assets/products/mini-photo-printer.jpg
   end_voiceover: Comment SHOP and I will send you the link.
   beats:
-  - query: scrapbook photos table
-    caption: Your best photos, stuck in your phone
+  - caption: Your best photos, stuck in your phone
     voiceover: My best photos never left my phone.
-  - query: craft table stickers
-    voiceover: This tiny printer makes inkless stickers from an app.
+    pixabay: 55903
+  - voiceover: This tiny printer makes inkless stickers from an app.
+    pixabay: 34594

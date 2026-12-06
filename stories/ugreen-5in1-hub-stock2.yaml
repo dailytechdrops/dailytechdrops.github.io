@@ -4,8 +4,8 @@ reel:
   product_photo: assets/products/ugreen-5in1-hub.jpg
   end_voiceover: Comment SHOP and I will send you the link.
   beats:
-  - query: cables tangled desk
-    caption: Why is every port taken?
+  - caption: Why is every port taken?
     voiceover: My thin laptop ran out of ports again.
-  - query: bright office desk laptop
-    voiceover: This UGREEN hub is slim and adds extra ports.
+    pixabay: 96
+  - voiceover: This UGREEN hub is slim and adds extra ports.
+    pixabay: 31392

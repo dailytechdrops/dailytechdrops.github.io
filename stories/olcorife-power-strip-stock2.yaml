@@ -4,8 +4,8 @@ reel:
   product_photo: assets/products/olcorife-power-strip.jpg
   end_voiceover: Comment SHOP and I will send you the link.
   beats:
-  - query: messy power strip cables
-    caption: One outlet, way too many plugs
+  - caption: One outlet, way too many plugs
     voiceover: My desk had one outlet and too many plugs.
-  - query: tidy desk setup
-    voiceover: This Olcorife strip has a flat plug and 8 outlets.
+    pixabay: 197208
+  - voiceover: This Olcorife strip has a flat plug and 8 outlets.
+    pixabay: 387100

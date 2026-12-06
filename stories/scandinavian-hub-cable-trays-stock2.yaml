@@ -4,8 +4,8 @@ reel:
   product_photo: assets/products/scandinavian-hub-cable-trays.jpg
   end_voiceover: Comment SHOP and I will send you the link.
   beats:
-  - query: messy cables under desk
-    caption: Watch the cable mess disappear
+  - caption: Watch the cable mess disappear
     voiceover: The cables under my desk were a mess.
-  - query: clean desk workspace
-    voiceover: These steel trays screw on and hide the cables.
+    pixabay: 378976
+  - voiceover: These steel trays screw on and hide the cables.
+    pixabay: 142370
