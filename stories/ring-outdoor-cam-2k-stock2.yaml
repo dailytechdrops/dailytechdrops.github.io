@@ -1,0 +1,11 @@
+name: ring-outdoor-cam-2k-stock2
+reel:
+  name: Ring Outdoor Cam 2K
+  product_photo: assets/products/ring-outdoor-cam-2k.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: Who is at your door right now?
+    voiceover: I never knew who was at my door.
+    pixabay: 156373
+  - voiceover: This Ring camera records outside in 2K.
+    pixabay: 84878

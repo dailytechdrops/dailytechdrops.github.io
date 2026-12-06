@@ -1,0 +1,11 @@
+name: retro-phone-handset-stock2
+reel:
+  name: Retro Phone Handset (Type-C)
+  product_photo: assets/products/retro-phone-handset.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: Remember real phone calls?
+    voiceover: I missed how phone calls used to feel.
+    pixabay: 257351
+  - voiceover: This handset plugs into a Type-C phone.
+    pixabay: 119507

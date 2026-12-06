@@ -1,0 +1,11 @@
+name: mini-photo-printer-stock2
+reel:
+  name: Mini Sticker Photo Printer
+  product_photo: assets/products/mini-photo-printer.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: Your best photos, stuck in your phone
+    voiceover: My best photos never left my phone.
+    pixabay: 231760
+  - voiceover: This tiny printer makes inkless stickers from an app.
+    pixabay: 6025

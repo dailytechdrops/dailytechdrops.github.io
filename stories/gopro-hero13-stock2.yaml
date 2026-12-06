@@ -1,0 +1,11 @@
+name: gopro-hero13-stock2
+reel:
+  name: GoPro HERO13 Black
+  product_photo: assets/products/gopro-hero13.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: Capture the whole trip
+    voiceover: I wanted to film the whole trip.
+    pixabay: 305657
+  - voiceover: The HERO13 shoots 5.3K video.
+    pixabay: 32657
