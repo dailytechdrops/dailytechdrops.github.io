@@ -167,5 +167,28 @@
         "watch_s": 2.8
       }
     }
+  },
+  {
+    "date": "2026-12-06",
+    "styles": {
+      "callout": {
+        "reach": 8,
+        "reels": 2,
+        "saves_shares": 0,
+        "watch_s": 2.2
+      },
+      "number": {
+        "reach": 0,
+        "reels": 1,
+        "saves_shares": 0,
+        "watch_s": 0
+      },
+      "question": {
+        "reach": 4,
+        "reels": 5,
+        "saves_shares": 0,
+        "watch_s": 2.0
+      }
+    }
   }
 ]
