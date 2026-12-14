@@ -190,5 +190,34 @@
         "watch_s": 2.0
       }
     }
+  },
+  {
+    "date": "2026-12-14",
+    "styles": {
+      "callout": {
+        "reach": 0,
+        "reels": 2,
+        "saves_shares": 0,
+        "watch_s": 4.1
+      },
+      "curiosity": {
+        "reach": 0,
+        "reels": 2,
+        "saves_shares": 0,
+        "watch_s": 3.1
+      },
+      "demo": {
+        "reach": 5,
+        "reels": 1,
+        "saves_shares": 0,
+        "watch_s": 0
+      },
+      "question": {
+        "reach": 0,
+        "reels": 3,
+        "saves_shares": 0,
+        "watch_s": 0
+      }
+    }
   }
 ]
