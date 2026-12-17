@@ -1,0 +1,11 @@
+name: ugreen-5in1-hub-stock2
+reel:
+  name: UGREEN 5-in-1 USB-C Hub
+  product_photo: assets/products/ugreen-5in1-hub.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: Why is every port taken?
+    voiceover: My thin laptop ran out of ports again.
+    pixabay: 96
+  - voiceover: This UGREEN hub is slim and adds extra ports.
+    pixabay: 31392

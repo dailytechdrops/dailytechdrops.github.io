@@ -1,0 +1,11 @@
+name: anker-525-charging-station-stock2
+reel:
+  name: Anker 525 Charging Station (7-in-1)
+  product_photo: assets/products/anker-525-charging-station.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: Charger clutter on your desk
+    voiceover: My desk was buried in chargers.
+    pixabay: 33094
+  - voiceover: This Anker station packs 7 ports into one strip.
+    pixabay: 186124

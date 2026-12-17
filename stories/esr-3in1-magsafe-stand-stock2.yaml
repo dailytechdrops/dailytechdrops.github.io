@@ -1,0 +1,11 @@
+name: esr-3in1-magsafe-stand-stock2
+reel:
+  name: ESR 3-in-1 MagSafe Charger Stand
+  product_photo: assets/products/esr-3in1-magsafe-stand.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: Three chargers on the nightstand
+    voiceover: My nightstand was a tangle of three chargers.
+    pixabay: 99243
+  - voiceover: This ESR stand charges phone, watch and earbuds together.
+    pixabay: 27230

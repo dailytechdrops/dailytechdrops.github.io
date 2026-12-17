@@ -1,0 +1,11 @@
+name: olcorife-power-strip-stock2
+reel:
+  name: Olcorife Flat Plug Power Strip, 8 Outlets
+  product_photo: assets/products/olcorife-power-strip.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: One outlet, way too many plugs
+    voiceover: My desk had one outlet and too many plugs.
+    pixabay: 197208
+  - voiceover: This Olcorife strip has a flat plug and 8 outlets.
+    pixabay: 387100

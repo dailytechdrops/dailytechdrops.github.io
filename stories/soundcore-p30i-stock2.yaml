@@ -1,0 +1,11 @@
+name: soundcore-p30i-stock2
+reel:
+  name: soundcore P30i Noise Cancelling Earbuds
+  product_photo: assets/products/soundcore-p30i.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: Earbuds that actually stay in?
+    voiceover: My earbuds kept falling out on the commute.
+    pixabay: 1003
+  - voiceover: These soundcore earbuds have noise cancelling.
+    pixabay: 3178

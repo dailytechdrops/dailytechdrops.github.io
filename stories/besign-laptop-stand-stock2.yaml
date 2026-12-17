@@ -1,0 +1,11 @@
+name: besign-laptop-stand-stock2
+reel:
+  name: BESIGN Aluminum Laptop Stand
+  product_photo: assets/products/besign-laptop-stand.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: Neck hurting from your laptop?
+    voiceover: My neck hurt from looking down all day.
+    pixabay: 96
+  - voiceover: This aluminum stand lifts the laptop up to 6 inches.
+    pixabay: 31392

@@ -1,0 +1,11 @@
+name: macbook-air-13-m5-stock2
+reel:
+  name: Apple MacBook Air 13-inch (M5)
+  product_photo: assets/products/macbook-air-13-m5.jpg
+  end_voiceover: Comment SHOP and I will send you the link.
+  beats:
+  - caption: Watch this laptop fit anywhere
+    voiceover: I wanted a laptop that was thin and fast.
+    pixabay: 22355
+  - voiceover: The MacBook Air has the M5 chip and a thin design.
+    pixabay: 133319
