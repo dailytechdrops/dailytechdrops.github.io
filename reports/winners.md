@@ -1,23 +1,22 @@
-## Winners: reels since 2026-11-17
+## Winners: reels since 2026-11-18
 
 ### What to repeat (last 30 days, from the winners dashboard)
 
-- Top reels: **UGREEN 5-in-1 USB-C Hub** (score 71, reach 98, watch 2.6s, callout hook); **FosPower NOAA Weather Radio with Hand Crank** (score 68, reach 16, watch 4.2s, curiosity hook); **Tapo C100 Indoor Security Camera** (score 67, reach 13, watch 3.6s, callout hook).
-- Lane: repeat **gadgets for everyone** (avg score 54); use less **everyday carry and security gadgets** (41).
-- Hook style: no clear winner yet (curiosity 54 vs demo 46).
+- Top reels: **Apple MacBook Air 13-inch (M5)** (score 66, reach 142, watch 3.0s, number hook); **Ring Outdoor Cam 2K** (score 64, reach 37, watch 4.3s, curiosity hook); **Mini Sticker Photo Printer** (score 62, reach 51, watch 2.7s, question hook).
+- Lane: repeat **kitchen and home gadgets** (avg score 55); use less **everyday carry and security gadgets** (42).
+- Hook style: no clear winner yet (curiosity 54 vs demo 48).
 - Time of day: no clear winner yet (evening (after 6) 51 vs midday (11 to 2) 49).
-- Most tapped on the shop page: **UGREEN 5-in-1 USB-C Hub** (1), **DJI Osmo Pocket 3** (1), **Logitech Pebble 2 Keyboard and Mouse Combo** (1). Remix these first and pick similar products.
-- Weakest reel: **REDTIGER F7N 4K Dash Cam** (score 29). Avoid repeating its angle.
+- Weakest reel: **REDTIGER F7N 4K Dash Cam** (score 30). Avoid repeating its angle.
 
 ### By hook style (reels older than two days)
 
 | Hook style | Reels | Avg score | Avg reach | Avg watch | Saves + shares | Shop taps |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| curiosity | 9 | 54 | 20 | 3.0s | 0 | 1 |
-| callout | 12 | 52 | 31 | 2.7s | 0 | 2 |
-| number | 7 | 50 | 34 | 2.3s | 0 | 1 |
-| question | 19 | 48 | 22 | 2.4s | 0 | 1 |
-| demo | 6 | 46 | 13 | 2.8s | 0 | 0 |
+| curiosity | 9 | 54 | 20 | 3.0s | 0 | 0 |
+| number | 7 | 50 | 34 | 2.3s | 0 | 0 |
+| callout | 10 | 50 | 26 | 2.7s | 0 | 0 |
+| question | 19 | 49 | 22 | 2.4s | 0 | 0 |
+| demo | 6 | 48 | 13 | 2.8s | 0 | 0 |
 
 ### Every reel, best first
 
@@ -25,56 +24,54 @@ Score is 0 to 100: the average share of other reels it beats on reach, saves, sh
 
 | Reel | Lane | Hook | Score | Reach | Saves | Shares | Watch | Shop taps |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [UGREEN 5-in-1 USB-C Hub](https://www.instagram.com/reel/Df2vFW0CAxg/) 11-17 | desk and home office gadgets | callout | 71 | 98 | 0 | 0 | 2.6s | 1 |
-| [FosPower NOAA Weather Radio with Hand Crank](https://www.instagram.com/reel/Df52pLwjhXQ/) 11-18 | phone, travel and charging gadgets | curiosity | 68 | 16 | 0 | 0 | 4.2s | 1 |
-| [Tapo C100 Indoor Security Camera](https://www.instagram.com/reel/Df3Z_SujwZF/) 11-17 | smart home and security | callout | 67 | 13 | 0 | 0 | 3.6s | 1 |
-| [Apple MacBook Air 13-inch (M5)](https://www.instagram.com/reel/DgBLmSqChBM/) 11-21 | gadgets for everyone | number | 65 | 142 | 0 | 0 | 3.0s | 0 |
-| [Ring Outdoor Cam 2K](https://www.instagram.com/reel/Df8TthTgWEi/) 11-19 | smart home and security | curiosity | 63 | 37 | 0 | 0 | 4.3s | 0 |
-| [DJI Osmo Pocket 3](https://www.instagram.com/reel/DgK955wBKeK/) 11-25 | gadgets for everyone | number | 62 | 44 | 0 | 0 | 2.0s | 1 |
-| [Ceptics 70W Universal Travel Adapter](https://www.instagram.com/reel/DgscPKoukJ8/) 12-08 | phone, travel and charging gadgets | question | 60 | 17 | 0 | 0 | 4.7s | 0 |
-| [Mini Sticker Photo Printer](https://www.instagram.com/reel/DgVvI7UNuKa/) 11-29 | gadgets for everyone | question | 60 | 51 | 0 | 0 | 2.7s | 0 |
-| [Garmin Forerunner 165](https://www.instagram.com/reel/DgERLX9HAFx/) 11-22 | gadgets for everyone | callout | 60 | 37 | 0 | 0 | 2.8s | 0 |
-| [GoPro HERO13 Black](https://www.instagram.com/reel/DgGxLLdnW_8/) 11-23 | gadgets for everyone | curiosity | 59 | 62 | 0 | 0 | 2.6s | 0 |
-| [BESIGN Aluminum Laptop Stand](https://www.instagram.com/reel/DgDZR21jAKM/) 11-22 | desk and home office gadgets | callout | 59 | 115 | 0 | 0 | 2.5s | 0 |
-| [Retro Phone Handset (Type-C)](https://www.instagram.com/reel/DgL01IaPp1c/) 11-25 | gadgets for everyone | question | 57 | 28 | 0 | 0 | 2.7s | 0 |
-| [Etekcity Digital Kitchen Scale](https://www.instagram.com/reel/DgTHwDgBnYj/) 11-28 | kitchen and home gadgets | callout | 56 | 69 | 0 | 0 | 2.2s | 0 |
-| [Apple iPad 11-inch (A16)](https://www.instagram.com/reel/Df_MU3qAlJG/) 11-20 | gadgets for everyone | curiosity | 56 | 15 | 0 | 0 | 3.0s | 0 |
-| [Amazon Fire HD 10 Tablet](https://www.instagram.com/reel/Df-F7dsDrir/) 11-20 | gadgets for everyone | question | 56 | 10 | 0 | 0 | 4.2s | 0 |
-| [Logitech Pebble 2 Keyboard and Mouse Combo](https://www.instagram.com/reel/Df5MkCtmVnd/) 11-18 | desk and home office gadgets | question | 56 | 28 | 0 | 0 | 1.4s | 1 |
-| [NEBULA Capsule 3 Projector](https://www.instagram.com/reel/DgRDPXmTqXO/) 11-27 | gadgets for everyone | demo | 55 | 8 | 0 | 0 | 5.0s | 0 |
-| [Apple Watch SE 3](https://www.instagram.com/reel/DgBnHKiCEJ8/) 11-21 | gadgets for everyone | question | 55 | 22 | 0 | 0 | 2.6s | 0 |
-| [Nintendo Switch 2 Pro Controller](https://www.instagram.com/reel/DgJpZa0BMHn/) 11-24 | gadgets for everyone | question | 52 | 106 | 0 | 0 | 1.8s | 0 |
-| [Elgato Stream Deck MK.2](https://www.instagram.com/reel/DgoJlqUhnCM/) 12-06 | desk and productivity | demo | 52 | 4 | 0 | 0 | 4.7s | 0 |
-| [Ring Pan-Tilt Indoor Cam](https://www.instagram.com/reel/DgSzHwiOJey/) 11-28 | smart home and security | curiosity | 52 | 17 | 0 | 0 | 2.4s | 0 |
-| [ThermoPro TP19H Instant-Read Thermometer](https://www.instagram.com/reel/DgN-MKchZlO/) 11-26 | kitchen and home gadgets | question | 51 | 3 | 0 | 0 | 7.2s | 0 |
-| [FIFINE K669B USB Microphone](https://www.instagram.com/reel/DgtTQUKzSfw/) 12-08 | desk and productivity | callout | 51 | 3 | 0 | 0 | 5.2s | 0 |
-| [LISEN MagSafe Car Mount](https://www.instagram.com/reel/DgTjReVhhHo/) 11-28 | phone, travel and charging gadgets | question | 51 | 28 | 0 | 0 | 2.0s | 0 |
-| [Yubico Security Key C NFC](https://www.instagram.com/reel/DgvBIvzA0Cn/) 12-09 | everyday carry and security gadgets | curiosity | 50 | 5 | 0 | 0 | 3.1s | 0 |
-| [Amazon eero 6+ Mesh Wi-Fi 3-Pack](https://www.instagram.com/reel/Df-oQf5jot0/) 11-20 | smart home and security | callout | 50 | 12 | 0 | 0 | 2.5s | 0 |
-| [Apple AirPods Pro 3](https://www.instagram.com/reel/Df8zMEpDyxt/) 11-19 | audio and headphones | question | 49 | 40 | 0 | 0 | 1.7s | 0 |
-| [Tapo 2K Pan/Tilt Security Camera](https://www.instagram.com/reel/DgLZXg9OHYV/) 11-25 | smart home and security | question | 49 | 28 | 0 | 0 | 1.9s | 0 |
-| [Anker 535 Car Charger (67W)](https://www.instagram.com/reel/DgnSpZ6BaS8/) 12-06 | phone, travel and charging gadgets | question | 49 | 13 | 0 | 0 | 2.3s | 0 |
-| [Apple AirPods 5](https://www.instagram.com/reel/DgAypxWk9iE/) 11-21 | audio and headphones | demo | 48 | 48 | 0 | 0 | 1.4s | 0 |
-| [Anker Nano Charger (30W)](https://www.instagram.com/reel/DgikhksB8Li/) 12-04 | phone, travel and charging gadgets | question | 48 | 5 | 0 | 0 | 2.8s | 0 |
-| [Samsung T7 Portable SSD 1TB](https://www.instagram.com/reel/Dgp3d0QT1Eu/) 12-07 | desk and productivity | callout | 48 | 4 | 0 | 0 | 3.0s | 0 |
-| [SanDisk Ultra Dual Drive Go USB Type-C 128GB](https://www.instagram.com/reel/Dgn1hs8yWNe/) 12-06 | gadgets for everyone | number | 48 | 5 | 0 | 0 | 2.8s | 0 |
-| [Anker Prime Power Bank 20,100mAh](https://www.instagram.com/reel/DgQi9RqtoX-/) 11-27 | phone, travel and charging gadgets | number | 48 | 8 | 0 | 0 | 2.6s | 0 |
-| [Sonos Ace Headphones](https://www.instagram.com/reel/DgD-cEYlHVN/) 11-22 | audio and headphones | curiosity | 48 | 14 | 0 | 0 | 2.1s | 0 |
-| [UGREEN Nexode Pro 100W 4-Port GaN Charger](https://www.instagram.com/reel/Dgk1GcbB34F/) 12-05 | phone, travel and charging gadgets | callout | 47 | 9 | 0 | 0 | 2.4s | 0 |
-| [SwitchBot Bot Smart Button Pusher](https://www.instagram.com/reel/Dgq9TG-NHKz/) 12-07 | smart home and security | curiosity | 46 | 2 | 0 | 0 | 3.2s | 0 |
-| [Beats Studio Pro](https://www.instagram.com/reel/DgOZu55Bkow/) 11-26 | audio and headphones | curiosity | 45 | 9 | 0 | 0 | 2.2s | 0 |
-| [Anker 7-in-1 USB-C Hub](https://www.instagram.com/reel/DgF0T6TiTo9/) 11-23 | desk and home office gadgets | number | 44 | 18 | 0 | 0 | 1.4s | 0 |
-| [JBL Charge 6 Portable Speaker](https://www.instagram.com/reel/DgNiu4Fgv0G/) 11-26 | audio and headphones | number | 44 | 7 | 0 | 0 | 2.3s | 0 |
-| [LED Clamp Desk Lamp](https://www.instagram.com/reel/DgI5FfijPd8/) 11-24 | desk and home office gadgets | question | 44 | 25 | 0 | 0 | 1.3s | 0 |
-| [Kasa Smart Wi-Fi Light Switch HS200](https://www.instagram.com/reel/DgtSd8VgITo/) 12-08 | smart home and security | question | 43 | 11 | 0 | 0 | 1.8s | 0 |
-| [Kindle Paperwhite](https://www.instagram.com/reel/DgWIA74slcd/) 11-29 | gadgets for everyone | callout | 43 | 8 | 0 | 0 | 2.0s | 0 |
-| [Meta Quest 3S](https://www.instagram.com/reel/DgQQ-NFB-Qf/) 11-27 | gadgets for everyone | callout | 42 | 3 | 0 | 0 | 2.5s | 0 |
-| [Brother P-touch PT-D210 Label Maker](https://www.instagram.com/reel/DgwGEVTvh-s/) 12-09 | desk and productivity | demo | 42 | 5 | 0 | 0 | 2.2s | 0 |
-| [KYY 15.6 Inch Portable Monitor](https://www.instagram.com/reel/DgVRFLUBz51/) 11-29 | desk and home office gadgets | demo | 42 | 8 | 0 | 0 | 1.9s | 0 |
-| [Beats Solo 4 On-Ear Headphones](https://www.instagram.com/reel/Df7pSeZAnSQ/) 11-19 | audio and headphones | number | 42 | 12 | 0 | 0 | 1.7s | 0 |
-| [Kindle Colorsoft](https://www.instagram.com/reel/DgGwpFSDnS8/) 11-23 | gadgets for everyone | demo | 38 | 6 | 0 | 0 | 1.7s | 0 |
-| [eufy Security Video Doorbell C30](https://www.instagram.com/reel/Dglk1OdP8As/) 12-05 | smart home and security | question | 36 | 3 | 0 | 0 | 1.8s | 0 |
-| [Tile Mate Bluetooth Tracker](https://www.instagram.com/reel/DglJUghhNZh/) 12-05 | everyday carry and security gadgets | question | 32 | 3 | 0 | 0 | 1.4s | 0 |
-| [Roku Streaming Stick HD](https://www.instagram.com/reel/DgI5iXviMmU/) 11-24 | smart home and security | callout | 32 | 2 | 0 | 0 | 1.6s | 0 |
-| [Govee Bluetooth Thermometer Hygrometer H5075](https://www.instagram.com/reel/DgjC4jZoaUL/) 12-04 | smart home and security | question | 32 | 3 | 0 | 0 | 1.1s | 0 |
-| [REDTIGER F7N 4K Dash Cam](https://www.instagram.com/reel/DgxrKhDzbQA/) 12-10 | phone, travel and charging gadgets | question | 29 | 2 | 0 | 0 | 0.9s | 0 |
+| [Apple MacBook Air 13-inch (M5)](https://www.instagram.com/reel/DgBLmSqChBM/) 11-21 | gadgets for everyone | number | 66 | 142 | 0 | 0 | 3.0s | 0 |
+| [Ring Outdoor Cam 2K](https://www.instagram.com/reel/Df8TthTgWEi/) 11-19 | smart home and security | curiosity | 64 | 37 | 0 | 0 | 4.3s | 0 |
+| [Mini Sticker Photo Printer](https://www.instagram.com/reel/DgVvI7UNuKa/) 11-29 | gadgets for everyone | question | 62 | 51 | 0 | 0 | 2.7s | 0 |
+| [Ceptics 70W Universal Travel Adapter](https://www.instagram.com/reel/DgscPKoukJ8/) 12-08 | phone, travel and charging gadgets | question | 61 | 17 | 0 | 0 | 4.7s | 0 |
+| [Garmin Forerunner 165](https://www.instagram.com/reel/DgERLX9HAFx/) 11-22 | gadgets for everyone | callout | 61 | 37 | 0 | 0 | 2.8s | 0 |
+| [GoPro HERO13 Black](https://www.instagram.com/reel/DgGxLLdnW_8/) 11-23 | gadgets for everyone | curiosity | 61 | 62 | 0 | 0 | 2.6s | 0 |
+| [BESIGN Aluminum Laptop Stand](https://www.instagram.com/reel/DgDZR21jAKM/) 11-22 | desk and home office gadgets | callout | 60 | 115 | 0 | 0 | 2.5s | 0 |
+| [FosPower NOAA Weather Radio with Hand Crank](https://www.instagram.com/reel/Df52pLwjhXQ/) 11-18 | phone, travel and charging gadgets | curiosity | 59 | 16 | 0 | 0 | 4.2s | 0 |
+| [Retro Phone Handset (Type-C)](https://www.instagram.com/reel/DgL01IaPp1c/) 11-25 | gadgets for everyone | question | 59 | 28 | 0 | 0 | 2.7s | 0 |
+| [Etekcity Digital Kitchen Scale](https://www.instagram.com/reel/DgTHwDgBnYj/) 11-28 | kitchen and home gadgets | callout | 58 | 69 | 0 | 0 | 2.2s | 0 |
+| [Apple iPad 11-inch (A16)](https://www.instagram.com/reel/Df_MU3qAlJG/) 11-20 | gadgets for everyone | curiosity | 57 | 15 | 0 | 0 | 3.0s | 0 |
+| [Amazon Fire HD 10 Tablet](https://www.instagram.com/reel/Df-F7dsDrir/) 11-20 | gadgets for everyone | question | 57 | 10 | 0 | 0 | 4.2s | 0 |
+| [NEBULA Capsule 3 Projector](https://www.instagram.com/reel/DgRDPXmTqXO/) 11-27 | gadgets for everyone | demo | 57 | 8 | 0 | 0 | 5.0s | 0 |
+| [Apple Watch SE 3](https://www.instagram.com/reel/DgBnHKiCEJ8/) 11-21 | gadgets for everyone | question | 56 | 22 | 0 | 0 | 2.6s | 0 |
+| [DJI Osmo Pocket 3](https://www.instagram.com/reel/DgK955wBKeK/) 11-25 | gadgets for everyone | number | 54 | 44 | 0 | 0 | 2.0s | 0 |
+| [Nintendo Switch 2 Pro Controller](https://www.instagram.com/reel/DgJpZa0BMHn/) 11-24 | gadgets for everyone | question | 54 | 106 | 0 | 0 | 1.8s | 0 |
+| [Ring Pan-Tilt Indoor Cam](https://www.instagram.com/reel/DgSzHwiOJey/) 11-28 | smart home and security | curiosity | 53 | 17 | 0 | 0 | 2.4s | 0 |
+| [Elgato Stream Deck MK.2](https://www.instagram.com/reel/DgoJlqUhnCM/) 12-06 | desk and productivity | demo | 53 | 4 | 0 | 0 | 4.7s | 0 |
+| [LISEN MagSafe Car Mount](https://www.instagram.com/reel/DgTjReVhhHo/) 11-28 | phone, travel and charging gadgets | question | 52 | 28 | 0 | 0 | 2.0s | 0 |
+| [ThermoPro TP19H Instant-Read Thermometer](https://www.instagram.com/reel/DgN-MKchZlO/) 11-26 | kitchen and home gadgets | question | 52 | 3 | 0 | 0 | 7.2s | 0 |
+| [FIFINE K669B USB Microphone](https://www.instagram.com/reel/DgtTQUKzSfw/) 12-08 | desk and productivity | callout | 52 | 3 | 0 | 0 | 5.2s | 0 |
+| [Amazon eero 6+ Mesh Wi-Fi 3-Pack](https://www.instagram.com/reel/Df-oQf5jot0/) 11-20 | smart home and security | callout | 51 | 12 | 0 | 0 | 2.5s | 0 |
+| [Yubico Security Key C NFC](https://www.instagram.com/reel/DgvBIvzA0Cn/) 12-09 | everyday carry and security gadgets | curiosity | 51 | 5 | 0 | 0 | 3.1s | 0 |
+| [Apple AirPods Pro 3](https://www.instagram.com/reel/Df8zMEpDyxt/) 11-19 | audio and headphones | question | 51 | 40 | 0 | 0 | 1.7s | 0 |
+| [Tapo 2K Pan/Tilt Security Camera](https://www.instagram.com/reel/DgLZXg9OHYV/) 11-25 | smart home and security | question | 51 | 28 | 0 | 0 | 1.9s | 0 |
+| [Anker 535 Car Charger (67W)](https://www.instagram.com/reel/DgnSpZ6BaS8/) 12-06 | phone, travel and charging gadgets | question | 50 | 13 | 0 | 0 | 2.3s | 0 |
+| [Apple AirPods 5](https://www.instagram.com/reel/DgAypxWk9iE/) 11-21 | audio and headphones | demo | 50 | 48 | 0 | 0 | 1.4s | 0 |
+| [Anker Prime Power Bank 20,100mAh](https://www.instagram.com/reel/DgQi9RqtoX-/) 11-27 | phone, travel and charging gadgets | number | 49 | 8 | 0 | 0 | 2.6s | 0 |
+| [SanDisk Ultra Dual Drive Go USB Type-C 128GB](https://www.instagram.com/reel/Dgn1hs8yWNe/) 12-06 | gadgets for everyone | number | 49 | 5 | 0 | 0 | 2.8s | 0 |
+| [Samsung T7 Portable SSD 1TB](https://www.instagram.com/reel/Dgp3d0QT1Eu/) 12-07 | desk and productivity | callout | 49 | 4 | 0 | 0 | 3.0s | 0 |
+| [Anker Nano Charger (30W)](https://www.instagram.com/reel/DgikhksB8Li/) 12-04 | phone, travel and charging gadgets | question | 49 | 6 | 0 | 0 | 2.6s | 0 |
+| [Sonos Ace Headphones](https://www.instagram.com/reel/DgD-cEYlHVN/) 11-22 | audio and headphones | curiosity | 49 | 14 | 0 | 0 | 2.1s | 0 |
+| [UGREEN Nexode Pro 100W 4-Port GaN Charger](https://www.instagram.com/reel/Dgk1GcbB34F/) 12-05 | phone, travel and charging gadgets | callout | 49 | 9 | 0 | 0 | 2.4s | 0 |
+| [SwitchBot Bot Smart Button Pusher](https://www.instagram.com/reel/Dgq9TG-NHKz/) 12-07 | smart home and security | curiosity | 47 | 2 | 0 | 0 | 3.2s | 0 |
+| [Beats Studio Pro](https://www.instagram.com/reel/DgOZu55Bkow/) 11-26 | audio and headphones | curiosity | 47 | 9 | 0 | 0 | 2.2s | 0 |
+| [Logitech Pebble 2 Keyboard and Mouse Combo](https://www.instagram.com/reel/Df5MkCtmVnd/) 11-18 | desk and home office gadgets | question | 47 | 28 | 0 | 0 | 1.4s | 0 |
+| [JBL Charge 6 Portable Speaker](https://www.instagram.com/reel/DgNiu4Fgv0G/) 11-26 | audio and headphones | number | 46 | 7 | 0 | 0 | 2.3s | 0 |
+| [Anker 7-in-1 USB-C Hub](https://www.instagram.com/reel/DgF0T6TiTo9/) 11-23 | desk and home office gadgets | number | 46 | 18 | 0 | 0 | 1.4s | 0 |
+| [LED Clamp Desk Lamp](https://www.instagram.com/reel/DgI5FfijPd8/) 11-24 | desk and home office gadgets | question | 45 | 25 | 0 | 0 | 1.3s | 0 |
+| [Kasa Smart Wi-Fi Light Switch HS200](https://www.instagram.com/reel/DgtSd8VgITo/) 12-08 | smart home and security | question | 44 | 11 | 0 | 0 | 1.8s | 0 |
+| [Kindle Paperwhite](https://www.instagram.com/reel/DgWIA74slcd/) 11-29 | gadgets for everyone | callout | 44 | 8 | 0 | 0 | 2.0s | 0 |
+| [Meta Quest 3S](https://www.instagram.com/reel/DgQQ-NFB-Qf/) 11-27 | gadgets for everyone | callout | 44 | 3 | 0 | 0 | 2.5s | 0 |
+| [KYY 15.6 Inch Portable Monitor](https://www.instagram.com/reel/DgVRFLUBz51/) 11-29 | desk and home office gadgets | demo | 43 | 8 | 0 | 0 | 1.9s | 0 |
+| [Beats Solo 4 On-Ear Headphones](https://www.instagram.com/reel/Df7pSeZAnSQ/) 11-19 | audio and headphones | number | 43 | 12 | 0 | 0 | 1.7s | 0 |
+| [Brother P-touch PT-D210 Label Maker](https://www.instagram.com/reel/DgwGEVTvh-s/) 12-09 | desk and productivity | demo | 43 | 5 | 0 | 0 | 2.2s | 0 |
+| [Kindle Colorsoft](https://www.instagram.com/reel/DgGwpFSDnS8/) 11-23 | gadgets for everyone | demo | 39 | 6 | 0 | 0 | 1.7s | 0 |
+| [eufy Security Video Doorbell C30](https://www.instagram.com/reel/Dglk1OdP8As/) 12-05 | smart home and security | question | 37 | 3 | 0 | 0 | 1.8s | 0 |
+| [Tile Mate Bluetooth Tracker](https://www.instagram.com/reel/DglJUghhNZh/) 12-05 | everyday carry and security gadgets | question | 33 | 3 | 0 | 0 | 1.4s | 0 |
+| [Roku Streaming Stick HD](https://www.instagram.com/reel/DgI5iXviMmU/) 11-24 | smart home and security | callout | 33 | 2 | 0 | 0 | 1.6s | 0 |
+| [Govee Bluetooth Thermometer Hygrometer H5075](https://www.instagram.com/reel/DgjC4jZoaUL/) 12-04 | smart home and security | question | 33 | 3 | 0 | 0 | 1.1s | 0 |
+| [REDTIGER F7N 4K Dash Cam](https://www.instagram.com/reel/DgxrKhDzbQA/) 12-10 | phone, travel and charging gadgets | question | 30 | 2 | 0 | 0 | 0.9s | 0 |
